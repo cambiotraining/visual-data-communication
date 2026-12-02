@@ -11,6 +11,7 @@ project:
     - materials/*.qmd
     - reference/*.qmd
     - references.qmd
+    - winton.md
 
 format:
   courseformat-html:
@@ -85,3 +86,6 @@ book:
         - reference/recipes.qmd
         - reference/gallery.qmd
         - references.qmd
+    - part: "Workshops"
+      chapters:
+        - winton.md
