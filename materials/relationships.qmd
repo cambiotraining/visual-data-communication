@@ -37,7 +37,7 @@ gapminder = pd.read_csv("data/gapminder_2010.csv")
 ```
 :::
 
-## The scatter plot <span class="badge-core">Core</span>
+## The scatter plot
 
 A scatter plot puts one variable on each axis and draws one point per observation. It is the default choice when you ask "does one thing go with another?"
 
@@ -60,7 +60,7 @@ p.show()
 
 Most countries are squashed into the left of the plot, because a few very rich countries stretch the x axis. Income is a classic *skewed* variable.
 
-## Log scales for skewed data <span class="badge-core">Core</span>
+## Log scales for skewed data
 
 On a log scale, each step along the axis is a multiplication rather than an addition: 1,000 to 10,000 to 100,000. This spreads out the crowded low values.
 
@@ -93,7 +93,7 @@ The relationship now looks close to a straight line: each doubling of income is 
 Many readers assume a linear axis. Write "log scale" in the axis label, and use readable tick labels such as $1,000 rather than 3.
 :::
 
-## Overplotting <span class="badge-core">Core</span>
+## Overplotting
 
 When points overlap, dense areas look the same as sparse ones. Transparency (`alpha`) helps: overlapping points build up darker areas.
 
@@ -120,7 +120,7 @@ p.show()
 
 With thousands of points, consider `geom_bin_2d()` or `geom_hex()`, which count points in small tiles, or a density contour.
 
-## Trend lines <span class="badge-core">Core</span>
+## Trend lines
 
 `geom_smooth()` adds a fitted line. `method = "lm"` fits a straight line; the default in R is a flexible curve (loess), which is useful for spotting non-linear patterns. The grey band is a confidence interval for the fitted line.
 
@@ -149,7 +149,7 @@ p.show()
 
 A trend line is a model. Only add one if it helps the message, and say what kind of line it is in the legend or caption. This course is about showing relationships; to calculate and test them, see [Core statistics 3: correlations](https://cambiotraining.github.io/corestats/materials/cs3_practical_correlations.html).
 
-## Adding a third variable <span class="badge-core">Core</span>
+## Adding a third variable
 
 Colour is the most common way to add a grouping variable. With six regions, though, the plot quickly becomes hard to read: six colours to tell apart and a legend to decode.
 

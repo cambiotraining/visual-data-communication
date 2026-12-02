@@ -177,3 +177,10 @@
   border-radius: 6px;
 }
 table.recipes td:first-child { font-weight: 600; }
+
+/* ---------- author byline on the home page ---------- */
+.author-byline { margin: 0.2rem 0 1.4rem 0; font-size: 1rem; line-height: 1.9; }
+.author-byline .author { white-space: nowrap; margin-right: 0.9rem; }
+.author-byline .author-name { font-weight: 700; color: #003E72; }
+.author-byline .author-links a { margin-left: 0.25rem; text-decoration: none; }
+.author-byline .author-affil { font-size: 0.9rem; color: #555; }

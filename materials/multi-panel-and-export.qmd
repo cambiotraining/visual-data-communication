@@ -48,14 +48,14 @@ species_cols = {"Adelie": "#E69F00", "Chinstrap": "#CC79A7", "Gentoo": "#009E73"
 ```
 :::
 
-## Small multiples or combined plots? <span class="badge-core">Core</span>
+## Small multiples or combined plots?
 
 There are two kinds of multi-panel figure:
 
 - **Small multiples**: the *same* plot repeated for different subsets of the data, with shared axes. Use `facet_wrap()` or `facet_grid()`. You have met these in earlier chapters.
 - **Combined plots**: *different* plots that together tell one story, such as a distribution, a comparison and a relationship. Use patchwork in R, or the composition operators in plotnine.
 
-## Combining plots <span class="badge-core">Core</span>
+## Combining plots
 
 Make each plot separately and store it in an object. Then combine them: `|` puts plots side by side and `/` stacks them.
 
@@ -135,7 +135,7 @@ In plotnine, panel letters are added to each plot with `labs(tag=...)`.
 A multi-panel figure should still have a single message, with each panel contributing to it. If the panels tell unrelated stories, they are probably separate figures.
 :::
 
-## Saving at the final size <span class="badge-core">Core</span>
+## Saving at the final size
 
 The most common reason for unreadable figures in papers is that they were made at one size and printed at another. Text, points and lines are drawn at a fixed physical size, so shrinking the image shrinks them too.
 
@@ -182,7 +182,7 @@ Combined plots made with `|` and `/` have the same `save()` method.
 
 At a journal column width, a base font size of 8 to 10 points usually matches the text of the paper. For slides, use 16 or more.
 
-## Which file format? <span class="badge-core">Core</span>
+## Which file format?
 
 | Format | Type | Use for |
 |---|---|---|
@@ -193,7 +193,7 @@ At a journal column width, a base font size of 8 to 10 points usually matches th
 
 When in doubt, save a PDF for print and a PNG for screens.
 
-## Reproducible figures <span class="badge-core">Core</span>
+## Reproducible figures
 
 - **Script every figure**, including panel letters, labels and annotations. Edits made by hand in other software have to be redone every time the data changes.
 - **Define colours and themes once**, at the top of your script or in a shared file, so every figure in a paper or thesis is consistent.

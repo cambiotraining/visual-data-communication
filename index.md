@@ -1,8 +1,17 @@
 ---
-author: "Camice Revier"
 date: today
 number-sections: false
 ---
+
+```{=html}
+<div class="author-byline">
+<span class="author"><span class="author-name">Camice Revier</span> <span class="author-links"><a href="https://orcid.org/0000-0002-0194-9723" aria-label="ORCID for Camice Revier"><i class="fa-brands fa-orcid" style="color:#a6ce39"></i></a> <a href="https://github.com/camice" aria-label="GitHub profile of Camice Revier"><i class="fa-brands fa-github" style="color:#4078c0"></i></a> <a href="mailto:cjr69@cam.ac.uk" aria-label="Email Camice Revier"><i class="fa fa-envelope" style="color:#003E72"></i></a></span></span>
+<span class="author"><span class="author-name">Hugo Tavares</span> <span class="author-links"><a href="https://orcid.org/0000-0001-9373-2726" aria-label="ORCID for Hugo Tavares"><i class="fa-brands fa-orcid" style="color:#a6ce39"></i></a> <a href="https://github.com/tavareshugo" aria-label="GitHub profile of Hugo Tavares"><i class="fa-brands fa-github" style="color:#4078c0"></i></a></span></span>
+<span class="author"><span class="author-name">Matt Castle</span> <span class="author-links"><a href="https://orcid.org/0000-0002-9439-552X" aria-label="ORCID for Matt Castle"><i class="fa-brands fa-orcid" style="color:#a6ce39"></i></a></span></span>
+<span class="author"><span class="author-name">Martin van Rongen</span> <span class="author-links"><a href="https://orcid.org/0000-0002-1441-367X" aria-label="ORCID for Martin van Rongen"><i class="fa-brands fa-orcid" style="color:#a6ce39"></i></a> <a href="https://github.com/mvanrongen" aria-label="GitHub profile of Martin van Rongen"><i class="fa-brands fa-github" style="color:#4078c0"></i></a> <a href="mailto:mv372@cam.ac.uk" aria-label="Email Martin van Rongen"><i class="fa fa-envelope" style="color:#003E72"></i></a></span></span>
+<div class="author-affil">Cambridge Centre for Research Informatics Training, University of Cambridge</div>
+</div>
+```
 
 # Welcome {.unnumbered}
 
@@ -60,7 +69,7 @@ Each chapter has the same structure:
 - **Learning objectives** at the top, so you know where you are heading.
 - Short explanations with worked examples you can copy and run.
 - **Exercises** marked by level, from one star (getting started) to three stars (more challenging).
-- Sections marked <span class="badge-core">Core</span> are needed for later chapters. Sections marked <span class="badge-ext">Extension</span> are optional, for when you finish early or want to go further.
+- Sections marked <span class="badge-ext">Extension</span> are optional, for when you finish early or want to go further. Everything else is needed for later chapters.
 - **Key points** at the end, for quick revision.
 
 ### Ways this course is taught
@@ -83,21 +92,24 @@ A basic working knowledge of either R or Python: you should be able to read a da
 
 ## Authors
 
-- **Camice Revier** \
+- **Camice Revier** <a href="https://orcid.org/0000-0002-0194-9723" aria-label="ORCID for Camice Revier"><i class="fa-brands fa-orcid" style="color:#a6ce39"></i></a> <a href="https://github.com/camice" aria-label="GitHub profile of Camice Revier"><i class="fa-brands fa-github" style="color:#4078c0"></i></a> <a href="mailto:cjr69@cam.ac.uk" aria-label="Email Camice Revier"><i class="fa fa-envelope" style="color:#003E72"></i></a> \
   _Affiliation_: Cambridge Centre for Research Informatics Training, University of Cambridge \
-  _Roles_: conceptualisation; writing (redesign of the course and materials); coding
-
-This version is a redesign of the original course by:
-
-- **Martin van Rongen** \
-  _Affiliation_: Bioinformatics Training Facility, University of Cambridge \
-  _Roles_: writing (original draft); conceptualisation; coding
-- **Hugo Tavares** \
-  _Affiliation_: Bioinformatics Training Facility, University of Cambridge \
+  _Roles_: conceptualisation; writing (redesign of the course and materials, version 2.0); coding
+- **Hugo Tavares** <a href="https://orcid.org/0000-0001-9373-2726" aria-label="ORCID for Hugo Tavares"><i class="fa-brands fa-orcid" style="color:#a6ce39"></i></a> <a href="https://github.com/tavareshugo" aria-label="GitHub profile of Hugo Tavares"><i class="fa-brands fa-github" style="color:#4078c0"></i></a> \
+  _Affiliation_: Cambridge Centre for Research Informatics Training, University of Cambridge \
   _Roles_: writing (review and editing); coding
 - **Matt Castle** \
-  _Affiliation_: Bioinformatics Training Facility, University of Cambridge \
+  _Affiliation_: Cambridge Centre for Research Informatics Training, University of Cambridge \
   _Roles_: conceptualisation
+- **Martin van Rongen** <a href="https://orcid.org/0000-0002-1441-367X" aria-label="ORCID for Martin van Rongen"><i class="fa-brands fa-orcid" style="color:#a6ce39"></i></a> <a href="https://github.com/mvanrongen" aria-label="GitHub profile of Martin van Rongen"><i class="fa-brands fa-github" style="color:#4078c0"></i></a> <a href="mailto:mv372@cam.ac.uk" aria-label="Email Martin van Rongen"><i class="fa fa-envelope" style="color:#003E72"></i></a> \
+  _Affiliation_: Cambridge Centre for Research Informatics Training, University of Cambridge \
+  _Roles_: writing (original draft, version 1.0); conceptualisation; coding
+
+Version 2.0 (2026) is a redesign of the original course, version 1.0, first written by Martin van Rongen.
+
+### Citing this course
+
+Revier C, Tavares H, Castle M, van Rongen M (2026). *Visual Data Communication: designing figures with purpose in R and Python*. Cambridge Centre for Research Informatics Training, University of Cambridge. <https://cambiotraining.github.io/visual-data-communication/>
 
 ## Data
 

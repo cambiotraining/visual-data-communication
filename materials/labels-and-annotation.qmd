@@ -47,7 +47,7 @@ gap_years = pd.read_csv("data/gapminder_1960_2010.csv")
 ```
 :::
 
-## Titles that say something <span class="badge-core">Core</span>
+## Titles that say something
 
 `labs()` sets the title, subtitle, caption and axis labels in one place.
 
@@ -91,7 +91,7 @@ p.show()
 Journals usually want the headline in the figure legend rather than on the figure. The principle is the same: the first sentence of the legend should state the message. For talks and posters, put the headline on the figure itself.
 :::
 
-## Direct labels instead of legends <span class="badge-core">Core</span>
+## Direct labels instead of legends
 
 For line charts, labelling each line where it ends removes the need for a legend. The approach is the same in both languages: make a small table of the last point of each line, then draw text there.
 
@@ -139,7 +139,7 @@ p.show()
 
 We extended the x axis to make room for the labels. Some labels may overlap where lines end close together. You can nudge individual labels by hand, or in R use the ggrepel package (`geom_text_repel()`), which moves labels apart automatically.
 
-## Annotation <span class="badge-core">Core</span>
+## Annotation
 
 Annotations explain *why* the data looks the way it does. `annotate()` adds a single piece of text, a line or a shape at a position you choose.
 
@@ -178,7 +178,7 @@ p.show()
 ```
 :::
 
-## Themes and clutter <span class="badge-core">Core</span>
+## Themes and clutter
 
 Everything that is not data (grid lines, borders, backgrounds) should earn its place. Built-in themes such as `theme_minimal()` and `theme_classic()` are a good start. `theme()` controls individual elements; `element_blank()` removes one.
 
@@ -220,7 +220,7 @@ p.show()
 
 With `coord_flip()` in Python, the grid lines we removed are the ones that run along the bars. Try changing `panel_grid_major_y` to `panel_grid_major_x` to see the difference.
 
-## Worked example: the full makeover <span class="badge-core">Core</span>
+## Worked example: the full makeover
 
 Here are all the techniques from this part of the course in one figure: sort, grey, highlight, label directly, and write a headline.
 

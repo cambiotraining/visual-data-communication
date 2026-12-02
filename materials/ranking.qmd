@@ -47,7 +47,7 @@ penguins = pd.read_csv("data/penguins.csv")
 ```
 :::
 
-## Counts and values <span class="badge-core">Core</span>
+## Counts and values
 
 There are two kinds of bar chart:
 
@@ -98,7 +98,7 @@ region_le
 ```
 :::
 
-## Sort by value <span class="badge-core">Core</span>
+## Sort by value
 
 By default, categories appear in alphabetical order, which is almost never what the reader needs. Sorting by value turns a lookup table into a ranking.
 
@@ -141,7 +141,7 @@ Note that with `coord_flip()` the `x` and `y` labels refer to the original axes,
 Sort by the value unless the categories have a natural order of their own, such as age groups, months, or dose levels. Then keep the natural order.
 :::
 
-## Dot plots and lollipops <span class="badge-core">Core</span>
+## Dot plots and lollipops
 
 Bars must start at zero, because we read their length. When all values are far from zero, or there are many categories, a dot plot uses less ink and lets the axis focus on the range that matters.
 

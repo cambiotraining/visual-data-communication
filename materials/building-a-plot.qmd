@@ -15,7 +15,7 @@ title: "Building a plot in layers"
 ![By the end of this chapter you will build this figure, layer by layer.](images/grammar_4.png){width=70%}
 :::
 
-## The grammar of graphics <span class="badge-core">Core</span>
+## The grammar of graphics
 
 Both ggplot2 (R) and plotnine (Python) are based on the *grammar of graphics* [@wickham2010]. Instead of choosing from a menu of chart types, you describe a plot in parts:
 
@@ -54,7 +54,7 @@ penguins.head()
 
 Each row is one penguin. We have its species, the island it was found on, bill length and depth, flipper length, body mass, sex and the year it was measured.
 
-## Layer 1: data and aesthetics <span class="badge-core">Core</span>
+## Layer 1: data and aesthetics
 
 Start by saying which data to use, and which variables map to x and y.
 
@@ -75,7 +75,7 @@ p.show()
 
 We have axes, but no data is drawn. That is because we have not yet said *how* to draw it.
 
-## Layer 2: a geometry <span class="badge-core">Core</span>
+## Layer 2: a geometry
 
 Add points with `geom_point()`.
 
@@ -119,7 +119,7 @@ p.show()
 
 At first sight, longer bills seem to be *shallower*. Keep that in mind.
 
-## Layer 3: mapping colour <span class="badge-core">Core</span>
+## Layer 3: mapping colour
 
 Now map `species` to colour, inside `aes()`.
 
@@ -150,7 +150,7 @@ Within every species, longer bills are *deeper*. The overall negative trend was 
 Anything inside `ggplot(aes(...))` applies to every layer. That is why both the points and the trend lines were coloured by species, and why we got one trend line per species.
 :::
 
-## Mapping versus setting <span class="badge-core">Core</span>
+## Mapping versus setting
 
 This is the most common source of confusion for beginners.
 
@@ -177,7 +177,7 @@ p.show()
 
 Here every point is the same blue, at the same size, partly transparent. If you accidentally write `aes(colour = "steelblue")`, the software treats `"steelblue"` as a tiny dataset with one category, and you get a legend with a single entry and a default colour. Try it to see.
 
-## Layer 4: labels and theme <span class="badge-core">Core</span>
+## Layer 4: labels and theme
 
 Readable labels and a cleaner theme make a big difference. Notice the title is a *headline*: it says what to notice.
 
@@ -210,7 +210,7 @@ p.show()
 ```
 :::
 
-## Saving a plot <span class="badge-core">Core</span>
+## Saving a plot
 
 Store the plot in an object, then save it with an explicit size. Set the size to how big the figure will be when it is used, not how big it looks on your screen. We cover this properly in [Multi-panel figures and export](multi-panel-and-export.qmd).
 

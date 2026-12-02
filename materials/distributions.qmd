@@ -54,7 +54,7 @@ penguins = pd.read_csv("data/penguins.csv")
 ```
 :::
 
-## One variable: histograms <span class="badge-core">Core</span>
+## One variable: histograms
 
 A histogram splits the values into bins and counts how many fall in each.
 
@@ -83,7 +83,7 @@ p.show()
 The default number of bins is rarely right. Too few bins hide structure; too many turn the histogram into noise. Try a few values and choose one that matches the precision of your measurements. Here, beak depth is measured to about 0.1 mm, so bins of 0.25 mm are reasonable.
 :::
 
-## Comparing groups <span class="badge-core">Core</span>
+## Comparing groups
 
 To compare the four groups, we can split the histogram into panels with `facet_wrap()`. Putting the panels in one column lines up the x axes, so the shifts between groups are easy to see.
 
@@ -112,7 +112,7 @@ p.show()
 
 Histograms work well for one to four groups. With more groups, the options below are easier to compare.
 
-## Box plots, violins and points <span class="badge-core">Core</span>
+## Box plots, violins and points
 
 A **box plot** summarises each group with five numbers: the median (thick line), the middle 50% of values (the box) and the range of typical values (the whiskers), with unusual values drawn as points.
 

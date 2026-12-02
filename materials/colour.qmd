@@ -24,7 +24,7 @@ Every region coloured: a legend to decode and no focus.</div>
 Everything grey except the group the message is about.</div>
 :::
 
-## Three kinds of palette <span class="badge-core">Core</span>
+## Three kinds of palette
 
 ![](images/palettes.png)
 
@@ -59,7 +59,7 @@ penguins = pd.read_csv("data/penguins.csv")
 ```
 :::
 
-## Qualitative colours you choose <span class="badge-core">Core</span>
+## Qualitative colours you choose
 
 The default colours are designed to be evenly spaced in hue, not to be easy to tell apart for everyone. The Okabe and Ito palette was designed to remain distinguishable for people with the common forms of colour vision deficiency [@okabe2008]. Set your own colours with `scale_colour_manual()`.
 
@@ -92,7 +92,7 @@ p.show()
 
 To give specific colours to specific groups, use a *named* vector (R) or dictionary (Python), for example `c(Adelie = "#E69F00", ...)`. Then the colours stay the same in every figure, even if a group is missing from one of them.
 
-## Sequential colours and viridis <span class="badge-core">Core</span>
+## Sequential colours and viridis
 
 For a continuous variable, use a palette that changes evenly in lightness. The viridis family was designed for this: it is perceptually even, works in greyscale, and is readable with colour vision deficiency.
 
@@ -129,7 +129,7 @@ Rainbow colour maps change lightness unevenly, so we see sharp boundaries where 
 
 ![The same volcano surface with a rainbow palette (left) and viridis (right).](images/rainbow.png){width=80%}
 
-## Diverging colours <span class="badge-core">Core</span>
+## Diverging colours
 
 A diverging palette uses two hues meeting at a neutral midpoint. It is right when the midpoint means something, such as zero change or zero correlation. Here is a correlation matrix of the Gapminder variables.
 
@@ -179,7 +179,7 @@ p.show()
 
 Setting `limits` to -1 and 1 keeps white at exactly zero, so the colours are honest even if the strongest correlation is only 0.6.
 
-## Grey first, then highlight <span class="badge-core">Core</span>
+## Grey first, then highlight
 
 This is the most useful colour technique for explanatory figures. Make everything grey, then add one strong colour only where you want attention. Create a true or false column for the group of interest, and map colour to it.
 

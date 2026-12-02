@@ -43,7 +43,7 @@ penguins = pd.read_csv("data/penguins.csv")
 
 We also load **patchwork** in R, which puts plots side by side with `|` and on top of each other with `/`. In Python, plotnine has the same operators built in. We cover this properly in [Multi-panel figures and export](multi-panel-and-export.qmd).
 
-## When must an axis start at zero? <span class="badge-core">Core</span>
+## When must an axis start at zero?
 
 It depends on the channel the reader uses.
 
@@ -54,7 +54,7 @@ In the figure above, the left panel makes a 3% difference look like a fivefold o
 
 ggplot2 and plotnine start bar axes at zero by default. The danger usually comes from zooming in afterwards.
 
-## Zooming without losing data <span class="badge-core">Core</span>
+## Zooming without losing data
 
 There are two ways to change the range of an axis, and they behave very differently.
 
@@ -104,7 +104,7 @@ p.save("images/generated/zoom-limits.png", width=7, height=3.5, dpi=150, verbose
 
 Look at the Gentoo box. On the left, every penguin heavier than 5,000 g was thrown away before the box was drawn, so the median is wrong. On the right, the box is correct and just cut off by the view. Use `coord_cartesian()` to zoom.
 
-## Breaks and labels <span class="badge-core">Core</span>
+## Breaks and labels
 
 Tick labels should be readable without thinking: thousands separators, currency symbols and percentages where relevant.
 

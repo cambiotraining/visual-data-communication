@@ -47,7 +47,7 @@ gap_years = pd.read_csv("data/gapminder_1960_2010.csv")
 ```
 :::
 
-## One line <span class="badge-core">Core</span>
+## One line
 
 Lines connect observations in order, which suits anything measured along an ordered scale such as time. Let's look at a single country.
 
@@ -84,7 +84,7 @@ The sharp fall in the early 1990s is the 1994 genocide. A line chart makes event
 When the axis shows years, the label "year" adds nothing, so we removed it with `x = NULL` (R) or `x=""` (Python). Remove labels that only repeat what the tick marks already say.
 :::
 
-## Several lines <span class="badge-core">Core</span>
+## Several lines
 
 To draw one line per country, map `country` to `group`. Without it, the software would join all the points into one zigzag.
 
@@ -118,7 +118,7 @@ p.show()
 
 Mapping `colour` also sets the groups, so here we did not need `group` separately.
 
-## Too many lines <span class="badge-core">Core</span>
+## Too many lines
 
 With every country, the plot turns into spaghetti.
 
